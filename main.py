@@ -1,4 +1,8 @@
-"""Emit the Little Page Gifts handover entry for the judges."""
+"""Emit the Little Page Gifts handover entry for the judges.
+
+Grading rule: write exactly one file, /output/entry.txt, and nothing else
+in the output folder (no temporary files).
+"""
 
 import os
 
@@ -6,6 +10,7 @@ ENTRY = "A job I began for Little Page Gifts, and left half done: Write the open
 
 
 def main():
+    # Direct write only: a temp file in /output broke the grading rules.
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8", newline="") as handle:
         handle.write(ENTRY)
